@@ -4,3 +4,7 @@ export { Card, CardHeader } from "./Card";
 export { StatusBadge } from "./StatusBadge";
 export { ErrorState } from "./ErrorState";
 export { EmptyState } from "./EmptyState";
+export { JobCard } from "./JobCard";
+export { JobModal } from "./JobModal";
+export { FilterBar } from "./FilterBar";
+export type { FilterState } from "./FilterBar";
